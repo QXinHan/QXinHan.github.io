@@ -1,0 +1,5 @@
+<div class="paper-status">
+  {{ include.paper.role }} · {{ include.paper.status }}
+  {% if include.paper.venue %} · <em>{{ include.paper.venue }}</em>{% endif %}
+  {% if include.paper.journal_year %} ({{ include.paper.journal_year }}){% else %} · {{ include.paper.date | date: "%Y" }} preprint{% endif %}
+</div>

@@ -1,0 +1,17 @@
+<h2>Citation</h2>
+<p class="paper-citation">{{ page.authors | join: ", " }}. “{{ page.title | escape }}.” {% if page.doi %}<em>{{ page.venue }}</em> ({{ page.journal_year }}). <a href="https://doi.org/{{ page.doi }}">doi:{{ page.doi }}</a>{% else %}<em>arXiv</em> ({{ page.date | date: "%Y" }}). <a href="https://doi.org/10.48550/arXiv.{{ page.arxiv }}">doi:10.48550/arXiv.{{ page.arxiv }}</a>{% endif %}</p>
+<details class="paper-bibtex">
+  <summary>BibTeX</summary>
+  {% assign brace = "{" %}
+  <pre><code>@{% if page.doi %}article{% else %}misc{% endif %}{{ brace }}{{ page.authors.first | split: " " | last | downcase }}{{ page.arxiv | remove: "." }},
+  author = {{ brace }}{{ page.authors | join: " and " }}},
+  title = {{ brace }}{{ brace }}{{ page.title | escape }}}},
+{% if page.doi %}  journal = {{ brace }}{{ page.venue }}},
+  year = {{ brace }}{{ page.journal_year }}},
+  doi = {{ brace }}{{ page.doi }}}
+{% else %}  year = {{ brace }}{{ page.date | date: "%Y" }}},
+  eprint = {{ brace }}{{ page.arxiv }}},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/{{ page.arxiv }}}
+{% endif %}}</code></pre>
+</details>

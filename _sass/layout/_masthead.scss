@@ -79,3 +79,13 @@
   border-bottom: 2px solid var(--global-text-color);
   /* No need to repeat pointer-events and cursor here */
 }
+
+@media (max-width: $small) {
+  .masthead__menu-item--lg {
+    padding-right: 0;
+  }
+
+  .greedy-nav .visible-links a {
+    margin: 0 0.35em;
+  }
+}

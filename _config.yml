@@ -11,12 +11,11 @@ locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
 title                    : "Zhuoyun Qian"
 title_separator          : "-"
-name                     : &name "Your Name"
-description              : &description "Your Name's academic portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
-url                      : https://qxinhan.github.io/ # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
-                                                           # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
+name                     : &name "Zhuoyun Qian"
+description              : &description "Zhuoyun Qian's research on binary analysis, software vulnerabilities, and malware classification."
+url                      : https://qxinhan.github.io
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "qxinhan/qxinhan.github.io"
+repository               : "QXinHan/QXinHan.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
@@ -24,11 +23,11 @@ repository               : "qxinhan/qxinhan.github.io"
 author:
   # Biographic information
   avatar           : "profile.jpg"
-  name             : "Zhuoyun Qian"
+  name             : *name
   pronouns         : "he/him" # Optional - This will be shown in the author profile section of the sidebar. If you do not want to include pronouns, simply leave this field blank.
-  bio              : "My research interests are in software security and software engineering. In daily life, I enjoy fitness, hiking, and exploring different kinds of sports."
-  location         : "Changchun, China"
-  employer         : "Northeast Normal University"
+  bio              : "Software security, binary analysis, and malware classification"
+  location         :
+  employer         :
   uri              :
   email           : "zhuoyunqian19@gmail.com"
 
@@ -36,7 +35,7 @@ author:
   # Academic websites
   academia         : # URL
   arxiv            : # URL - Update with the correct link to your profile
-  googlescholar    : "https://scholar.google.com/citations?user=hTCFmSgAAAAJ&hl=zh-CN&authuser=1"
+  googlescholar    : "https://scholar.google.com/citations?user=hTCFmSgAAAAJ"
   inspire-hep      : # URL
   impactstory      : # URL
   orcid            : # URL
@@ -52,7 +51,7 @@ author:
   bitbucket        : # Username - Update with your username on the site
   codepen          : # Username
   dribbble         : # Username
-  github           : "https://github.com/QXinHan"
+  github           : "QXinHan"
   kaggle           : # Username  
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 
@@ -67,7 +66,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : "https://www.linkedin.com/in/%E5%8D%93%E9%9B%B2-%E9%92%B1-771386311/"
+  linkedin         : "%E5%8D%93%E9%9B%B2-%E9%92%B1-771386311/"
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
@@ -85,12 +84,10 @@ author:
 
 # Publication Category - The following the list of publication categories and their headings
 publication_category:
-  books:
-    title: 'Books'
-  manuscripts:
-    title: 'Journal Articles'    
-  conferences:
-    title: 'Conference Papers'
+  journal:
+    title: 'Journal articles'
+  preprints:
+    title: 'Preprints'
 
 # Site Settings
 teaser                   :  # filename of teaser fallback teaser image placed in /images/ for social media previews
@@ -167,6 +164,27 @@ include:
   - _pages
   - files
 exclude:
+  # Keep the AcademicPages examples in the repository, off the public site.
+  - _pages/archive-layout-with-content.md
+  - _pages/cv-json.md
+  - _pages/markdown.md
+  - _pages/non-menu-page.md
+  - _pages/portfolio.html
+  - _pages/talkmap.html
+  - _pages/talks.html
+  - _pages/teaching.html
+  - _portfolio
+  - _talks
+  - _teaching
+  - files/bibtex1.bib
+  - files/paper1.pdf
+  - files/paper2.pdf
+  - files/paper3.pdf
+  - files/slides1.pdf
+  - files/slides2.pdf
+  - files/slides3.pdf
+  - talkmap
+  - markdown_generator
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache

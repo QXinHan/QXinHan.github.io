@@ -1,0 +1,139 @@
+/* Shared typography for the research highlights, CV and paper records. */
+#main {
+  --paper-link: #186879;
+  width: 100%;
+
+  a:not(.btn):not(.pagination--pager) {
+    text-underline-offset: 0.15em;
+    text-decoration-thickness: 1px;
+  }
+
+  .page__content a:not(.btn), .archive a, .paper-links a {
+    color: var(--paper-link);
+  }
+
+  .page__title {
+    line-height: 1.2;
+  }
+}
+
+html[data-theme="dark"] #main {
+  --paper-link: #91dfef;
+}
+
+.paper-list {
+  padding: 0;
+  margin: 0 0 1.5em;
+  list-style: none;
+
+  li {
+    margin: 0;
+    padding: 0.9em 0;
+  }
+
+  li + li {
+    border-top: 1px solid var(--global-border-color);
+  }
+
+  .paper-list__title {
+    display: inline-block;
+    font-weight: 600;
+    line-height: 1.35;
+  }
+
+  li p {
+    font-size: 0.94em;
+    margin: 0.3em 0;
+  }
+}
+
+.paper-group {
+  max-width: 44em;
+
+  h2 {
+    border-bottom: 1px solid var(--global-border-color);
+    margin: 1.6em 0 0;
+    padding-bottom: 0.4em;
+  }
+
+  .archive__item-title {
+    font-family: inherit;
+    font-size: 1.1em;
+    line-height: 1.35;
+    margin: 1em 0 0.35em;
+  }
+
+  .list__item + .list__item {
+    border-top: 1px solid var(--global-border-color);
+  }
+}
+
+.paper-status, .paper-meta, .paper-excerpt {
+  line-height: 1.5;
+  margin: 0.35em 0;
+}
+
+.paper-meta, .paper-list .paper-status {
+  font-size: 0.88em;
+}
+
+header .paper-meta {
+  margin: 1em 0 1.5em;
+}
+
+.paper-links {
+  margin-top: 0.4em;
+}
+
+.paper-excerpt {
+  margin: 0.6em 0 1.15em;
+  font-size: 0.94em;
+}
+
+.page__content .paper-citation {
+  font-size: 0.92em;
+  overflow-wrap: anywhere;
+}
+
+.paper-bibtex {
+  margin-bottom: 1.5em;
+
+  summary {
+    color: var(--paper-link);
+    cursor: pointer;
+    font-weight: 600;
+  }
+
+  pre, code {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+}
+
+@media print {
+  .masthead, .sidebar, .page__footer, .page__share, .pagination {
+    display: none;
+  }
+
+  body, #main, #main .archive, #main .page {
+    width: 100%;
+    max-width: none;
+    padding: 0;
+    margin: 0;
+    float: none;
+    font-size: 10pt;
+  }
+
+  #main li, .archive__item {
+    break-inside: avoid;
+  }
+
+  #main h2 {
+    break-after: avoid;
+    margin-top: 1em;
+  }
+
+  .archive .page__title::before {
+    content: attr(data-author) " · ";
+  }
+}

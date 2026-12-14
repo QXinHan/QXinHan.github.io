@@ -1,0 +1,11 @@
+{% assign papers = site.publications | sort: 'date' | reverse %}
+<ul class="paper-list">
+  {% for paper in papers %}
+    {% if include.highlights and paper.highlight == nil %}{% continue %}{% endif %}
+    <li>
+      <a class="paper-list__title" href="{{ paper.url | relative_url }}">{% if include.highlights %}{{ paper.highlight | escape }}{% else %}{{ paper.title | escape }}{% endif %}</a>
+      {% if include.highlights %}<p>{{ paper.excerpt | strip_html | escape }}</p>{% endif %}
+      {% include publication-status.html paper=paper %}
+    </li>
+  {% endfor %}
+</ul>

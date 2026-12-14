@@ -1,10 +1,20 @@
 ---
 permalink: /
-title: "Zhuoyun Qian"
+title: "About me"
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
 
-I am Zhuoyun Qian, an undergraduate student at Northeast Normal University. My research interests are in software security and software engineering, and recently I have also become interested in LLM security. In research, I enjoy working on interesting problems that can also have meaningful real-world impact. Outside research, I enjoy fitness, hiking, and many other kinds of sports. I am also very willing to try different outdoor activities.
+I study how security tools interpret compiled programs. In my work on Windows binaries, I investigate how a mistake early in the analysis can change a malware detector’s verdict. I also study how to trace that verdict back to the code that explains it.
+
+I earned my B.S. in Computer Science and Technology from **Northeast Normal University** in June 2026. From September 2023 to July 2026, I worked with Prof. Fangtian Zhong as a research assistant at **Montana State University**.
+
+My broader interests include software engineering and the security of large language models. Outside research, I enjoy hiking, working out, and trying new sports.
+
+## Research highlights
+
+{% include paper-list.html highlights="true" %}
+
+[All publications]({{ '/publications/' | relative_url }}) · [Full CV]({{ '/cv/' | relative_url }}) · [Email me](mailto:{{ site.author.email }})
