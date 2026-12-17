@@ -2,6 +2,11 @@
 
 <!-- start custom head snippets -->
 
+{% if page.url == '/' %}
+<!-- Keep the homepage URL out of cross-origin requests, including the visitor map. -->
+<meta name="referrer" content="same-origin"/>
+{% endif %}
+
 <!-- Support for Academicons -->
 <link rel="stylesheet" href="{{ base_path }}/assets/css/academicons.css"/>
 

@@ -1,39 +1,20 @@
 ---
 permalink: /terms/
-title: "Terms and Privacy Policy"
-modified: 2016-06-06
+title: "Privacy"
+modified: 2026-12-17
+excerpt: "How this site counts homepage visits and remembers your display preferences."
 ---
 
-{% include base_path %}
-{% include toc %}
+## Visitor map
 
-## Privacy Policy
+The [homepage]({{ '/' | relative_url }}#visitors) automatically loads a map image from Flag Counter. Your browser sends Flag Counter your IP address and browser information when it requests the image. The homepage asks your browser to omit the referring URL.
 
-The privacy of my visitors is extremely important. This Privacy Policy outlines the types of personal information that is received and collected and how it is used.
+Flag Counter estimates a country or region from your IP address. The map and linked statistics are public. They do not show your IP address or precise location. VPNs, shared networks and blocked images can affect the counts.
 
-First and foremost, I will never share your email address or any other personal information to anyone without your direct consent.
+[Flag Counter](https://www.flagcounter.com/privacy.html) says the image uses no cookies. To limit repeat counts, the service keeps a hash derived from your IP address and the counter ID for up to seven days. Clicking the map opens Flag Counter’s own website, which may use cookies and display ads.
 
-### Log Files
+## Hosting and display preferences
 
-Like many other websites, this site uses log files to help learn about when, from where, and how often traffic flows to this site. The information in these log files include:
+[GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection) hosts this site and logs IP addresses for security. Some scripts load from cdnjs and jsDelivr, which receive ordinary browser requests.
 
-* Internet Protocol addresses (IP)
-* Types of browser
-* Internet Service Provider (ISP)
-* Date and time stamp
-* Referring and exit pages
-* Number of clicks
-
-All of this information is not linked to anything that is personally identifiable.
-
-### Cookies and Web Beacons
-
-When you visit this site "convenience" cookies are stored on your computer when you submit a comment to help you log in faster to [Disqus](https://disqus.com) the next time you leave a comment.
-
-Third-party advertisers may also place and read cookies on your browser and/or use web beacons to collect information. This site has no access or control over these cookies. You should review the respective privacy policies on any and all third-party ad servers for more information regarding their practices and how to opt-out.
-
-If you wish to disable cookies, you may do so through your web browser options. Instructions for doing so can be found on the specific web browsers' websites.
-
-#### Google Analytics
-
-Google Analytics is a web analytics tool I use to help understand how visitors engage with this website. It reports website trends using cookies and web beacons without identifying individual visitors. You can read [Google Analytics Privacy Policy](https://www.google.com/analytics/learn/privacy.html).
+If you choose a light or dark theme, this site saves that choice in your browser’s local storage. Clearing site data resets it.

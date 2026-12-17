@@ -1,0 +1,38 @@
+.page__content .visitor-map {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1em 2em;
+  margin: 2em 0 1em;
+  padding-top: 1.5em;
+  border-top: 1px solid var(--global-border-color);
+  font-size: 0.9em;
+
+  > div:first-child {
+    flex: 1 1 14em;
+  }
+
+  h2 {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 1.25em;
+  }
+
+  p {
+    margin: 0.4em 0;
+  }
+
+  .visitor-map__image {
+    width: 100%;
+    max-width: 340px;
+    margin: 0 auto;
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 0.35em;
+  }
+}
